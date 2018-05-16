@@ -1,5 +1,9 @@
 Welcome to the puttza.github.io wiki!
 
+git clone
+
+`$ git clone "repository_url"`
+
 git add
 
 `$ git add --all`
@@ -37,13 +41,13 @@ git show remote url
 
 git set remote url
 
-`$ git config --set remote.origin.url "remote_url.git"`
+`$ git config --set remote.origin.url "remote_url"`
 
 git show all branch
 
 `$ git branch -a`
 
-git create new brach and checkout
+git create new branch and checkout
 
 `$ git checkout -b "new_branch_name"`
 
@@ -52,5 +56,6 @@ Misc:
 $ git diff
 $ git log
 $ git status
-$ git pull
+$ git pull - fetch and update the source code
+$ git fetch - just see if there're any updates
 ```
