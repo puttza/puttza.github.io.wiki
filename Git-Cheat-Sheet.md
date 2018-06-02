@@ -59,3 +59,10 @@ $ git status
 $ git pull - fetch and update the source code
 $ git fetch - just see if there're any updates
 ```
+
+Merge branch develop into master
+```
+$ git checkout master 
+$ git merge develop
+$ git push origin master 
+```
